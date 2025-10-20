@@ -1,0 +1,285 @@
+/* ===== RESET GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* ===== CONTAINER CENTRAL ===== */
+div.center {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2%;
+}
+
+div.clear {
+    clear: both;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    background-color: #3b5998; /* Azul principal */
+    padding: 8px 0;
+    height: 70px;
+}
+
+div.logo {
+    float: left;
+    color: #fff;
+}
+
+div.logo h2 {
+    font-size: 29px;
+    font-weight: normal;
+    
+}
+
+/* ===== FORMULÁRIO DE LOGIN ===== */
+form.form-login {
+    float: right;
+}
+
+form.form-login div.form-element {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+form.form-login div.form-element p {
+    color: white;
+    font-size: 14px;
+}
+
+form.form-login div.form-element input[type=email],
+form.form-login div.form-element input[type=password] {
+    margin-top: 5px;
+    border: none;
+    padding: 5px;
+    outline: none;
+    border-radius: 3px;
+}
+
+form.form-login div.form-element input[type=submit] {
+    cursor: pointer;
+    border: none;
+    background-color: #3a6cd6;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 3px;
+    transition: background 0.3s;
+}
+
+form.form-login div.form-element input[type=submit]:hover {
+    background-color: #1f4ba6;
+}
+
+/* ===== SEÇÃO PRINCIPAL ===== */
+section.main {
+    background: linear-gradient(white, #d3d8e8);
+    padding: 40px 0;
+}
+
+/* ===== IMAGEM DAS PESSOAS ===== */
+div.img-pessoas {
+    float: left;
+    width: 60%;
+}
+
+div.img-pessoas img {
+    max-width: 100%;
+    height: auto;
+}
+
+div.img-pessoas h3 {
+    max-width: 460px;
+    font-size: 20px;
+    color: #0e385f;
+    margin-top: 10px;
+}
+
+/* ===== ÁREA DE ABRIR CONTA ===== */
+div.abrir-conta {
+    float: left;
+    width: 40%;
+}
+
+div.abrir-conta h2 {
+    color: #333;
+    font-size: 35px;
+}
+
+div.abrir-conta h3 {
+    color: #1b1a1a;
+    font-size: 19px;
+    margin-top: 10px;
+    font-weight: normal;
+}
+
+/* ===== FORMULÁRIO DE CRIAR CONTA ===== */
+form.criar-conta {
+    margin-top: 10px;
+}
+
+/* Layout responsivo em colunas */
+.w50 {
+    width: 50%;
+    float: left;
+    padding: 5px 5px 0 0;
+}
+
+.w100 {
+    width: 100%;
+    float: left;
+    padding: 5px 5px 0 0;
+}
+
+form.criar-conta input {
+    width: 100%;
+}
+
+form.criar-conta input[type=email],
+form.criar-conta input[type=text],
+form.criar-conta input[type=password] {
+    font-size: 18px;
+    padding: 8px 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Botão principal verde */
+form.criar-conta input[type=submit] {
+    background: linear-gradient(#67ae55, #578843);
+    background-color: #69a74e;
+    border: 1px solid #3b6e22;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+form.criar-conta input[type=submit]:hover {
+    background-color: #67ae55;
+    background: linear-gradient(#81d66c, #75b85b);
+}
+
+/* ===== CAMPOS ESPECIAIS ===== */
+form.criar-conta .w100 h3 {
+    color: #90949c;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+form.criar-conta select.nascimento {
+    font-size: 18px;
+    float: left;
+    padding: 5px 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 5px;
+    outline: none;
+    margin-top: 5px;
+}
+
+form.criar-conta .input-radio {
+    display: inline-block;
+    padding: 0 10px 0 0;
+    margin: 0 0 15px 0;
+}
+
+form.criar-conta .input-radio label {
+    display: inline-block;
+    padding: 5px 5px 0 0;
+}
+
+form.criar-conta .input-radio input[type=radio] {
+    width: auto !important;
+    display: inline-block;
+}
+
+label {
+    color: #1d2129;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* ===== SEÇÃO DE LÍNGUAS ===== */
+section.linguas {
+    padding: 20px 0;
+    background: #fff;
+}
+
+section.linguas nav ul li {
+    display: inline-block;
+}
+
+section.linguas nav ul li a {
+    color: #385898;
+    font-size: 14px;
+    padding-right: 10px;
+}
+
+section.linguas nav ul li a:hover {
+    text-decoration: underline;
+}
+
+section.linguas nav ul li a.selecionado {
+    color: #737373;
+    cursor: default;
+    text-decoration: none;
+}
+
+section.linguas .center {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 8px;
+}
+
+section.linguas .center:last-child {
+    border: none;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media screen and (max-width: 768px) {
+    .logo,
+    form.form-login {
+        width: 100%;
+        text-align: center;
+        float: none;
+        
+    }
+    header{
+        height: 250px;   
+    }
+   
+
+    form.form-login, .form-element {
+        display: inline-block;
+        margin-top: 40px;
+    }
+
+    form.form-login div.form-element {
+        display: block;
+        margin: 10px 0;
+    }
+
+    form.form-login div.form-element input[type=email],
+    form.form-login div.form-element input[type=password] {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    form.form-login div.form-element input[type=submit] {
+        width: 140px;
+    }
+
+    div.img-pessoas {
+        display: none; /* Esconde imagem em mobile */
+    }
+
+    div.abrir-conta {
+        width: 100%; /* Form ocupa toda a largura */
+    }
+}
